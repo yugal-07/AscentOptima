@@ -1,5 +1,7 @@
 # AscentOptima - AI Digital Twin for College Elevator Optimization
 
+**Live Demo:** https://yugal-07.github.io/AscentOptima/
+
 ## Overview
 
 AscentOptima is a state-of-the-art digital twin simulation platform that models and optimizes elevator dispatch systems for college campuses. This comprehensive tool combines real-time physics simulation, predictive AI algorithms, and immersive 3D visualization to demonstrate how intelligent elevator control can significantly reduce student wait times and improve campus transportation efficiency.
