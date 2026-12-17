@@ -23,7 +23,8 @@ jobs:
         with:
           node-version: 22
           cache: npm
-      - run: npm ci
+      # legacy-peer-deps: pinned esbuild@0.25 conflicts with vite@8's optional peer (^0.27 || ^0.28); nothing imports esbuild directly
+      - run: npm ci --legacy-peer-deps
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3
         with:
